@@ -1,0 +1,626 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>למה לבחור בנו? ניסיון של שנים בהדברה — מדבירון</title>
+  <meta name="description" content="צוות מומחים מוסמך עם ניסיון רב בהדברת מזיקים. אנחנו משתמשים בחומרים בטוחים ובשיטות מתקדמות. למדו על הגישה המקצועית שלנו.">
+  <meta name="keywords" content="מדבירון, חברת הדברה מקצועית, מומחי הדברה, שירותי הדברה לבית פרטי, הדברה בטוחה">
+  <meta name="robots" content="index, follow">
+  
+  <meta property="og:title" content="למה לבחור בנו? ניסיון של שנים בהדברה — מדבירון">
+  <meta property="og:description" content="צוות מומחים מוסמך עם ניסיון רב בהדברת מזיקים. אנחנו משתמשים בחומרים בטוחים ובשיטות מתקדמות. למדו על הגישה המקצועית שלנו.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="למה לבחור בנו? ניסיון של שנים בהדברה — מדבירון">
+  <meta name="twitter:description" content="צוות מומחים מוסמך עם ניסיון רב בהדברת מזיקים. אנחנו משתמשים בחומרים בטוחים ובשיטות מתקדמות. למדו על הגישה המקצועית שלנו.">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512x512.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <!-- Cookie Consent -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.css" />
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.umd.js"></script>
+    <!-- Mickidum Accessibility Toolbar -->
+    <script src="https://cdn.jsdelivr.net/gh/mickidum/acc_toolbar/acctoolbar/acctoolbar.min.js"></script>
+<!-- Zappy Analytics -->
+<script>
+(function() {
+  'use strict';
+  
+  // Configuration
+  var config = {
+    websiteId: 'fb694d7e-538e-4a4c-a192-76f72e618122',
+    apiUrl: 'https://api.zappy5.com/api/analytics/track',
+    sessionDuration: 30 * 60 * 1000, // 30 minutes
+    visitorDuration: 30 * 24 * 60 * 60 * 1000, // 30 days
+    trackPageViews: true,
+    trackClicks: true,
+    trackFormSubmissions: true
+  };
+  
+  // Generate or retrieve persistent visitor ID (30 days)
+  function getVisitorId() {
+    var visitorKey = 'zappy_visitor_' + config.websiteId;
+    var visitor = null;
+    
+    try {
+      visitor = localStorage.getItem(visitorKey);
+      if (visitor) {
+        var visitorData = JSON.parse(visitor);
+        var now = Date.now();
+        
+        // Check if visitor ID is still valid (30 days)
+        if (now - visitorData.created < config.visitorDuration) {
+          // Update last seen timestamp
+          visitorData.lastSeen = now;
+          localStorage.setItem(visitorKey, JSON.stringify(visitorData));
+          return visitorData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: LocalStorage not available');
+    }
+    
+    // Generate new visitor ID
+    var newVisitorId = 'zv_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      localStorage.setItem(visitorKey, JSON.stringify({
+        id: newVisitorId,
+        created: Date.now(),
+        lastSeen: Date.now()
+      }));
+    } catch (e) {
+      // Continue without local storage
+    }
+    
+    return newVisitorId;
+  }
+  
+  // Generate or retrieve session ID (30 minutes)
+  function getSessionId() {
+    var sessionKey = 'zappy_session_' + config.websiteId;
+    var session = null;
+    
+    try {
+      session = sessionStorage.getItem(sessionKey);
+      if (session) {
+        var sessionData = JSON.parse(session);
+        var now = Date.now();
+        
+        // Check if session is still valid
+        if (now - sessionData.timestamp < config.sessionDuration) {
+          // Update timestamp
+          sessionData.timestamp = now;
+          sessionStorage.setItem(sessionKey, JSON.stringify(sessionData));
+          return sessionData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: SessionStorage not available');
+    }
+    
+    // Generate new session ID
+    var newSessionId = 'zs_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      sessionStorage.setItem(sessionKey, JSON.stringify({
+        id: newSessionId,
+        timestamp: Date.now()
+      }));
+    } catch (e) {
+      // Continue without session storage
+    }
+    
+    return newSessionId;
+  }
+  
+  var visitorId = getVisitorId();
+  var sessionId = getSessionId();
+  
+  // Track an event
+  function trackEvent(eventType, data) {
+    data = data || {};
+    
+    var eventData = {
+      website_id: config.websiteId,
+      event_type: eventType,
+      page_path: window.location.pathname,
+      referrer: document.referrer || 'direct',
+      visitor_id: visitorId,
+      session_id: sessionId,
+      metadata: data
+    };
+    
+    // Use sendBeacon if available (better for page unload events)
+    if (navigator.sendBeacon) {
+      var blob = new Blob([JSON.stringify(eventData)], { type: 'application/json' });
+      navigator.sendBeacon(config.apiUrl, blob);
+    } else {
+      // Fallback to fetch
+      fetch(config.apiUrl, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(eventData),
+        keepalive: true
+      }).catch(function(error) {
+        console.warn('Zappy Analytics: Failed to track event', error);
+      });
+    }
+  }
+  
+  // Track page view
+  if (config.trackPageViews) {
+    trackEvent('pageview', {
+      title: document.title,
+      url: window.location.href
+    });
+  }
+  
+  // Track clicks on important elements
+  if (config.trackClicks) {
+    document.addEventListener('click', function(e) {
+      var target = e.target;
+      
+      // Track button clicks (counted as actions)
+      if (target.tagName === 'BUTTON' || target.closest('button')) {
+        var button = target.tagName === 'BUTTON' ? target : target.closest('button');
+        trackEvent('click', {
+          element: 'button',
+          text: button.textContent.trim().substring(0, 100),
+          id: button.id || null,
+          class: button.className || null
+        });
+      }
+      
+      // Track link clicks (navigation - not counted as actions)
+      else if (target.tagName === 'A' || target.closest('a')) {
+        var link = target.tagName === 'A' ? target : target.closest('a');
+        trackEvent('navigation', {
+          element: 'link',
+          text: link.textContent.trim().substring(0, 100),
+          href: link.href,
+          external: link.hostname !== window.location.hostname
+        });
+      }
+    }, true);
+  }
+  
+  // Track form submissions
+  if (config.trackFormSubmissions) {
+    document.addEventListener('submit', function(e) {
+      var form = e.target;
+      
+      trackEvent('form_submit', {
+        form_id: form.id || null,
+        form_name: form.name || null,
+        form_action: form.action || null,
+        form_method: form.method || 'GET'
+      });
+    }, true);
+  }
+  
+  // Track time on page (send on page unload)
+  var pageLoadTime = Date.now();
+  
+  window.addEventListener('beforeunload', function() {
+    var timeOnPage = Math.floor((Date.now() - pageLoadTime) / 1000); // in seconds
+    
+    trackEvent('page_unload', {
+      time_on_page: timeOnPage,
+      page_path: window.location.pathname
+    });
+  });
+  
+  // Expose tracking function globally for custom events
+  window.zappyAnalytics = {
+    track: trackEvent,
+    getVisitorId: function() { return visitorId; },
+    getSessionId: function() { return sessionId; }
+  };
+  
+})();
+</script>
+<!-- End Zappy Analytics -->
+
+    <style id="zappy-dropdown-submenu-styles">
+      /* ========== DESKTOP DROPDOWN SUBMENU STYLES ========== */
+      /* Base styles for dropdown submenus - parent must be positioned */
+      .nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu) { position: relative; }
+      /* Submenu base - hidden by default */
+      .nav-menu .sub-menu, nav .sub-menu, .navbar .sub-menu, #navMenu .sub-menu { display: block !important; position: absolute !important; top: 100%; left: 0; min-width: 220px; background: white; border-radius: 8px; box-shadow: 0 8px 25px rgba(0,0,0,0.15); padding: 8px 0; opacity: 0; visibility: hidden; transform: translateY(10px); transition: all 0.3s ease; z-index: 1000; list-style: none; pointer-events: none; }
+      /* CRITICAL: Desktop hover styles to show dropdown */
+      .nav-menu li:hover > .sub-menu, nav li:hover > .sub-menu, .navbar li:hover > .sub-menu, #navMenu li:hover > .sub-menu { opacity: 1 !important; visibility: visible !important; transform: translateY(0) !important; pointer-events: auto !important; }
+      /* Submenu item styling */
+      .sub-menu li { list-style: none; margin: 0; padding: 0; }
+      .sub-menu a { display: block !important; padding: 10px 16px !important; color: #333 !important; font-weight: 500; text-decoration: none; white-space: nowrap; transition: background-color 0.2s; }
+      .sub-menu a:hover { background-color: #f5f5f5; }
+      /* RTL (Hebrew/Arabic) dropdown positioning */
+      [dir="rtl"] .nav-menu .sub-menu, [dir="rtl"] nav .sub-menu, [dir="rtl"] .navbar .sub-menu, html[lang="he"] .nav-menu .sub-menu, html[lang="he"] nav .sub-menu, html[lang="he"] .navbar .sub-menu, html[lang="ar"] .nav-menu .sub-menu, html[lang="ar"] nav .sub-menu, html[lang="ar"] .navbar .sub-menu { left: auto !important; right: 0 !important; }
+      /* Hide empty dropdown menus */
+      .sub-menu:empty, .sub-menu:not(:has(li:not(.zappy-hidden-menu-item))), .sub-menu:not(:has(li)) { display: none !important; opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; }
+      /* Desktop: show submenu on Menu Group hover */
+      li:has(.menu-group-title):hover > .sub-menu { opacity: 1 !important; visibility: visible !important; transform: translateY(0) !important; pointer-events: auto !important; }
+      /* Menu Group title styling */
+      .nav-menu > li > .menu-group-title, #navMenu > li > .menu-group-title { display: inline-block; padding: 0.5rem 1rem; cursor: default; user-select: none; }
+      
+      /* ========== MOBILE SUBMENU STYLES ========== */
+      @media (max-width: 768px) {
+        .nav-menu .sub-menu, nav .sub-menu, .navbar .sub-menu, #navMenu .sub-menu { position: static !important; transform: none !important; box-shadow: none !important; background: transparent !important; max-height: 0; overflow: hidden; opacity: 0; visibility: hidden; transition: max-height 0.3s ease, opacity 0.3s ease; padding: 0 !important; border-radius: 0 !important; }
+        .sub-menu.mobile-expanded { max-height: 500px !important; opacity: 1 !important; visibility: visible !important; padding: 8px 0 8px 16px !important; }
+        [dir="rtl"] .sub-menu.mobile-expanded, html[lang="he"] .sub-menu.mobile-expanded { padding: 8px 16px 8px 0 !important; }
+        /* Disable hover behavior on mobile */
+        .nav-menu li:hover > .sub-menu, nav li:hover > .sub-menu, .navbar li:hover > .sub-menu, #navMenu li:hover > .sub-menu { opacity: 0; visibility: hidden; pointer-events: none; }
+        .nav-menu li > .sub-menu.mobile-expanded, nav li > .sub-menu.mobile-expanded, .navbar li > .sub-menu.mobile-expanded, #navMenu li > .sub-menu.mobile-expanded { opacity: 1 !important; visibility: visible !important; pointer-events: auto !important; }
+        .nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu) { display: flex !important; flex-wrap: wrap !important; align-items: center !important; }
+        .nav-menu li:has(.sub-menu) > a, nav li:has(.sub-menu) > a, .navbar li:has(.sub-menu) > a, #navMenu li:has(.sub-menu) > a { flex: 1 !important; }
+        .nav-menu li:has(.sub-menu) > a [class*="chevron"], .nav-menu li:has(.sub-menu) > a [class*="arrow"], .nav-menu li:has(.sub-menu) > a .fa-chevron-down, .nav-menu li:has(.sub-menu) > a .fa-angle-down, nav li:has(.sub-menu) > a [class*="chevron"], nav li:has(.sub-menu) > a [class*="arrow"], #navMenu li:has(.sub-menu) > a [class*="chevron"], #navMenu li:has(.sub-menu) > a [class*="arrow"] { display: none !important; visibility: hidden !important; }
+        .mobile-submenu-toggle { display: flex !important; align-items: center !important; justify-content: center !important; width: 44px !important; height: 44px !important; background: transparent !important; border: none !important; cursor: pointer !important; }
+        .mobile-submenu-toggle::after { content: '' !important; width: 0 !important; height: 0 !important; border-left: 6px solid transparent !important; border-right: 6px solid transparent !important; border-top: 7px solid currentColor !important; transition: transform 0.3s ease !important; }
+        .mobile-submenu-toggle.expanded::after { transform: rotate(180deg) !important; }
+        .nav-menu li:has(.sub-menu) > .sub-menu, nav li:has(.sub-menu) > .sub-menu { flex-basis: 100% !important; width: 100% !important; }
+        .sub-menu a { padding: 10px 0 !important; display: block !important; }
+        .nav-menu li:has(.sub-menu) > .menu-group-title, nav li:has(.sub-menu) > .menu-group-title, .navbar li:has(.sub-menu) > .menu-group-title, #navMenu li:has(.sub-menu) > .menu-group-title { flex: 1 !important; }
+      }
+      @media (min-width: 769px) { .mobile-submenu-toggle { display: none !important; } }
+    </style>
+</head>
+<body>
+  <nav class="navbar" dir="rtl">
+  <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+    <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+      <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+    <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display:none;">
+      <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+  </button>
+  
+  <button class="phone-header-btn" aria-label="Call">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+    </svg>
+  </button>
+  
+  <div class="nav-container">
+    <div class="nav-brand">
+      <a href="/" class="logo-link">
+        <img src="/assets/business-logo.webp" alt="מדבירון" class="logo" />
+      </a>
+    </div>
+    
+    <ul class="nav-menu" id="navMenu"><li><a href="/services">שירותים</a></li><li><a href="/about">אודות</a></li></ul>
+    
+    <div class="nav-cta-container">
+      <a href="/contact" class="nav-cta-btn">צור קשר</a>
+    </div>
+  </div>
+</nav>
+  
+  <main>
+    <section class="about-story-section" data-layout-spec="אודות-story">
+  <div class="about-story-container">
+    <div class="about-story-content">
+      <h1 class="about-story-title">הדברה מקצועית שאפשר לסמוך עליה</h1>
+      <p class="about-story-paragraph">מדבירון מתמחה בשירותי הדברה איכוטיים לבתים ולעסקים, תוך שימת דגש על תקשורת רגועה, עבודה קפדנית ותיעוד מלא של כל שלב. אנחנו מאמינים שהדברה אפקטיבית מתחילה בהקשבה לצרכי הלקוח ובהבנה מעמיקה של המצב הספציפי.</p>
+      <p class="about-story-paragraph">הצוות שלנו מורכב מטכנאים מוסמכים עם ניסיון רב, המשתמשים בשיטות מתקדמות ובחומרים בטוחים. אנחנו מספקים שירות מהיר, יעיל ושקוף, עם דגש על בטיחות התושבים והסביבה. כל טיפול מלווה בדוח מפורט ובמעקב לאחר הביצוע.</p>
+    </div>
+    <div class="about-story-image-wrapper">
+      <img data-placeholder="about-story-image-1" data-context="Professional pest control technician in clean white uniform with company logo, standing in a well-lit modern home interior, holding professional equipment, friendly and approachable expression, clean and organized setting, natural lighting, portrait orientation, Israeli professional service aesthetic" width="600" height="800" src="/assets/site-about-story-image-1.webp" alt="טכנאי הדברה מקצועי במדי עבודה">
+    </div>
+  </div>
+  <div class="about-story-divider-wrapper">
+    <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 L0,25 Q100,30 200,22 T400,28 Q500,20 600,25 T800,22 Q900,28 1000,20 T1200,25 L1200,60 Z" fill="#F6F7F9"></path>
+    </svg>
+  </div>
+</section>
+
+<section class="about-values-section" data-layout-spec="אודות-values">
+  <div class="about-values-container">
+    <div class="about-values-header">
+      <h2>מה מנחה את העבודה שלנו</h2>
+      <p>אנחנו לא רק מדבירים מזיקים – אנחנו בונים אמון ושקט נפשי. כל החלטה שאנחנו מקבלים מושתתת על ערכים ברורים שמבטיחים שירות מקצועי, שקוף ואחראי.</p>
+    </div>
+    
+    <div class="about-values-grid">
+      <article class="value-card">
+        <div class="value-icon">
+          <svg data-element-type="icon" data-icon-type="svg" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 4L28.24 16.76L41 21L28.24 25.24L24 38L19.76 25.24L7 21L19.76 16.76L24 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M34 34L35.5 38.5L40 40L35.5 41.5L34 46L32.5 41.5L28 40L32.5 38.5L34 34Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M14 8L15 11L18 12L15 13L14 16L13 13L10 12L13 11L14 8Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+        <h3>החלטות שמציבות בטיחות במקום הראשון</h3>
+        <p>אנחנו משתמשים רק בחומרים מאושרים ובשיטות עבודה בטוחות. בכל טיפול אנחנו שואלים קודם: "האם זה בטוח למשפחה? לילדים? לחיות מחמד?" – ורק אז מתקדמים.</p>
+      </article>
+      
+      <article class="value-card">
+        <div class="value-icon">
+          <svg data-element-type="icon" data-icon-type="svg" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="12" width="32" height="28" rx="2" stroke="currentColor" stroke-width="2"></rect>
+            <path d="M8 20H40" stroke="currentColor" stroke-width="2"></path>
+            <circle cx="16" cy="16" r="1.5" fill="currentColor"></circle>
+            <circle cx="20" cy="16" r="1.5" fill="currentColor"></circle>
+            <circle cx="24" cy="16" r="1.5" fill="currentColor"></circle>
+            <path d="M14 28L20 34L34 26" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </div>
+        <h3>שקיפות מלאה במקום הבטחות מנופחות</h3>
+        <p>לא נבטיח דברים שאי אפשר להבטיח. אנחנו מסבירים בדיוק מה נעשה, למה, וכמה זמן זה ייקח. אתם תקבלו הסבר ברור על התהליך, החומרים והמחיר – ללא הפתעות.</p>
+      </article>
+      
+      <article class="value-card">
+        <div class="value-icon">
+          <svg data-element-type="icon" data-icon-type="svg" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 44C35.0457 44 44 35.0457 44 24C44 12.9543 35.0457 4 24 4C12.9543 4 4 12.9543 4 24C4 35.0457 12.9543 44 24 44Z" stroke="currentColor" stroke-width="2"></path>
+            <path d="M24 16V24L30 30" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="24" cy="24" r="2" fill="currentColor"></circle>
+          </svg>
+        </div>
+        <h3>שירות נקי ומכבד</h3>
+        <p>אנחנו מגיעים בזמן, עובדים בסדר ובניקיון, ומשאירים את המקום כמו שהיה – רק בלי המזיקים. אנחנו מכבדים את הבית שלכם ואת הזמן שלכם, כי זה חלק מהמקצועיות.</p>
+      </article>
+      
+      <article class="value-card">
+        <div class="value-icon">
+          <svg data-element-type="icon" data-icon-type="svg" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 4V12M24 36V44M44 24H36M12 24H4" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2"></circle>
+            <path d="M24 16C27.3137 16 30 18.6863 30 22" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            <path d="M18 26C18 29.3137 20.6863 32 24 32" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <h3>חשיבה על טווח ארוך, לא רק פתרון מהיר</h3>
+        <p>המטרה שלנו היא לא רק להיפטר מהבעיה היום – אלא למנוע את הבעיה הבאה. אנחנו מייעצים איך לשמור על הבית מוגן לאורך זמן, כי מניעה חוסכת כסף וכאב ראש.</p>
+      </article>
+    </div>
+  </div>
+  
+  <div class="about-values-divider-wrapper">
+    <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 L0,30 L1200,0 L1200,60 Z" fill="var(--bg-light)"></path>
+      <line x1="0" y1="30" x2="1200" y2="0" stroke="var(--secondary)" stroke-width="1.5"></line>
+    </svg>
+  </div>
+</section>
+
+<section class="about-team-section" data-layout-spec="אודות-team">
+  <div class="about-team-container">
+    <div class="about-team-header">
+      <h2>האנשים מאחורי השירות</h2>
+      <p>צוות מקצועי ומנוסה המתמחה בהדברת מזיקים ברמה הגבוהה ביותר. כל חבר צוות מביא איתו ידע ייחודי ומחויבות מלאה לשביעות רצונכם.</p>
+    </div>
+
+    <div class="about-team-grid">
+      <article class="about-team-card">
+        <div class="about-team-portrait">
+          <img data-placeholder="team-member-1" data-context="Professional headshot of Israeli pest control inspector in clean uniform, confident and approachable expression, light neutral background, high quality portrait photography" width="280" height="280" src="/assets/site-team-member-1.webp" alt="תמונת פרופיל של מנהל הבדיקות">
+        </div>
+        <div class="about-team-info">
+          <h3>דני כהן · מנהל בדיקות</h3>
+          <p>מתמחה בביצוע בדיקות יסודיות ומדויקות לזיהוי מזיקים בבתים ובעסקים. עם ניסיון של מעל 12 שנה בתחום, דני מבטיח שכל פינה נבדקת ומטופלת כראוי.</p>
+        </div>
+      </article>
+
+      <article class="about-team-card">
+        <div class="about-team-portrait">
+          <img data-placeholder="team-member-2" data-context="Professional headshot of Israeli commercial pest control specialist, experienced and trustworthy appearance, modern business setting, high quality portrait photography" width="280" height="280" src="/assets/site-team-member-2.webp" alt="תמונת פרופיל של מומחה לעסקים">
+        </div>
+        <div class="about-team-info">
+          <h3>רונית לוי · מומחית לעסקים</h3>
+          <p>אחראית על טיפול במבנים מסחריים ועסקיים. רונית מתמחה בפתרונות הדברה מותאמים למסעדות, בתי מלון ומשרדים, תוך שמירה על תקני בריאות ובטיחות מחמירים.</p>
+        </div>
+      </article>
+
+      <article class="about-team-card">
+        <div class="about-team-portrait">
+          <img data-placeholder="team-member-3" data-context="Professional headshot of Israeli pest prevention specialist, friendly and knowledgeable expression, clean professional environment, high quality portrait photography" width="280" height="280" src="/assets/site-team-member-3.webp" alt="תמונת פרופיל של מומחה למניעה">
+        </div>
+        <div class="about-team-info">
+          <h3>יוסי מזרחי · מומחה למניעה</h3>
+          <p>מתמקד בפתרונות מניעה ארוכי טווח ובליווי שוטף של לקוחות. יוסי מספק ייעוץ מקצועי להגנה מתמשכת מפני מזיקים ומבטיח סביבה בטוחה ונקייה לאורך זמן.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <div class="about-team-divider-wrapper">
+    <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="team-divider-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1"></stop>
+          <stop offset="100%" style="stop-color:#F6F7F9;stop-opacity:1"></stop>
+        </linearGradient>
+      </defs>
+      <path d="M0,60 L0,30 Q200,25 400,30 T800,30 Q1000,25 1200,30 L1200,60 Z" fill="url(#team-divider-gradient)"></path>
+    </svg>
+  </div>
+</section>
+
+<section class="about-certifications-section" data-layout-spec="אודות-certifications">
+  <div class="about-certifications-container">
+    <div class="about-certifications-content">
+      <div class="about-certifications-text">
+        <h2>רישוי ותקינה מקצועית</h2>
+        <p>כל שירותי ההדברה שלנו מבוצעים בהתאם לתקנות משרד הבריאות ובפיקוח רשויות הרישוי. אנו מחויבים לשקיפות מלאה ולעבודה לפי הסטנדרטים המחמירים ביותר בתעשייה.</p>
+      </div>
+      
+      <div class="about-certifications-panel">
+        <div class="about-certifications-official-info">
+          <div class="about-certifications-info-row">
+            <span class="about-certifications-label">מספר רישיון:</span>
+            <span class="about-certifications-license">HD-2024-8371</span>
+          </div>
+          <div class="about-certifications-info-row">
+            <span class="about-certifications-label">ביטוח אחריות מקצועית:</span>
+            <span class="about-certifications-value">בתוקף עד 12/2025</span>
+          </div>
+          <div class="about-certifications-info-row">
+            <span class="about-certifications-label">תקן איכות:</span>
+            <span class="about-certifications-value">ISO 9001:2015</span>
+          </div>
+        </div>
+        
+        <div class="about-certifications-documents">
+          <div class="about-certifications-doc-tile">
+            <svg data-element-type="icon" data-icon-type="svg" class="about-certifications-doc-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 3C4.44772 3 4 3.44772 4 4V16C4 16.5523 4.44772 17 5 17H15C15.5523 17 16 16.5523 16 16V7L12 3H5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M12 3V7H16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M8 10H12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M8 13H12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+            <span class="about-certifications-doc-label">סיכום עבודה מסופק</span>
+          </div>
+          <div class="about-certifications-doc-tile">
+            <svg data-element-type="icon" data-icon-type="svg" class="about-certifications-doc-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 3C4.44772 3 4 3.44772 4 4V16C4 16.5523 4.44772 17 5 17H15C15.5523 17 16 16.5523 16 16V7L12 3H5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M12 3V7H16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M7 11L9 13L13 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span class="about-certifications-doc-label">הנחיות טיפול לאחר הדברה</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="about-certifications-divider-wrapper">
+    <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,80 L0,45 Q100,38 200,42 T400,35 Q500,40 600,38 T800,42 Q900,35 1000,40 T1200,38 L1200,80 Z" fill="var(--bg-dark)"></path>
+    </svg>
+  </div>
+</section>
+
+<section class="about-locations-section" data-layout-spec="אודות-locations">
+  <div class="about-locations-container">
+    <div class="about-locations-header">
+      <h2>איפה אנחנו פועלים</h2>
+      <p>מדבירון מספקת שירותי הדברה מקצועיים באזורים הבאים. אם אתם נמצאים באזור סמוך שאינו מופיע ברשימה, צרו קשר ונוודא זמינות.</p>
+    </div>
+
+    <div class="about-locations-grid">
+      <div class="about-locations-column">
+        <div class="location-chip">תל אביב-יפו</div>
+        <div class="location-chip">רמת גן</div>
+        <div class="location-chip">גבעתיים</div>
+        <div class="location-chip">בני ברק</div>
+        <div class="location-chip">רמת השרון</div>
+      </div>
+
+      <div class="about-locations-column">
+        <div class="location-chip">הרצליה</div>
+        <div class="location-chip">כפר סבא</div>
+        <div class="location-chip">רעננה</div>
+        <div class="location-chip">הוד השרון</div>
+        <div class="location-chip">פתח תקווה</div>
+      </div>
+
+      <div class="about-locations-column">
+        <div class="location-chip">ראשון לציון</div>
+        <div class="location-chip">חולון</div>
+        <div class="location-chip">בת ים</div>
+        <div class="location-chip">רחובות</div>
+        <div class="location-chip">נס ציונה</div>
+      </div>
+    </div>
+
+    <div class="about-locations-note">
+      <svg data-no-icon-edit="true" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10 0C4.477 0 0 4.477 0 10s4.477 10 10 10 10-4.477 10-10S15.523 0 10 0zm1 15H9v-2h2v2zm0-4H9V5h2v6z" fill="currentColor"></path>
+      </svg>
+      <p>לא מצאתם את האזור שלכם? צרו קשר ונבדוק האם נוכל לספק שירות באזורכם.</p>
+    </div>
+  </div>
+
+  <div class="about-locations-divider-wrapper">
+    <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 L0,30 Q100,25 200,30 T400,25 Q500,30 600,25 T800,30 Q900,25 1000,30 T1200,25 L1200,60 Z" fill="var(--bg-light)"></path>
+    </svg>
+  </div>
+</section>
+
+<section class="about-cta-section" data-layout-spec="אודות-cta">
+  <div class="about-cta-container">
+    <div class="about-cta-content">
+      <h2 class="about-cta-heading">בואו נפתור את זה בשקט ובמקצועיות</h2>
+      <p class="about-cta-text">צרו קשר לקבלת הערכה מקצועית ותכנית פעולה ברורה. אנחנו כאן כדי לעזור לכם להתמודד עם כל בעיית מזיקים בצורה יעילה, מקצועית ומותאמת אישית.</p>
+      <a href="/contact" class="about-cta-button">צרו קשר</a>
+      <p class="about-cta-reassurance">צעדים ברורים • עבודה נקייה • הדרכה מעשית למניעה</p>
+    </div>
+  </div>
+</section>
+  </main>
+  
+  <footer class="site-footer"><div class="footer-container"><div class="footer-grid"><div class="footer-column footer-about"><img src="/assets/business-logo.webp" alt="מדבירון" class="logo" /><p class="footer-description">שירותי הדברה מקצועיים ואמינים לבית ולעסק. פתרונות יעילים וידידותיים לסביבה.</p></div><div class="footer-column footer-links"><h3 class="footer-title">קישורים מהירים</h3><ul class="footer-nav"><li><a href="/services">שירותים</a></li><li><a href="/about">אודות</a></li><li><a href="/contact">צור קשר</a></li></ul></div><div class="footer-column footer-contact"><h3 class="footer-title">יצירת קשר</h3><ul class="contact-list"><li><i class="fas fa-envelope"></i><a href="mailto:[business_email]">[business_email]</a></li><li><i class="fas fa-phone"></i><a href="tel:[business_phone]">[business_phone]</a></li><li><a href="/"><i class="fas fa-map-marker-alt"></i><span>[business_address]</span></a></li></ul></div><div class="footer-column footer-social"><h3 class="footer-title">עקבו אחרינו</h3><div class="social-links"><a href="[facebook_handle]" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="[instagram_handle]" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="[whatsapp_handle]" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div></div></div><div class="footer-bottom"><div class="legal-links"><a href="/privacy">Privacy Policy</a><span class="separator">|</span><a href="/terms">Terms &amp; Conditions</a><span class="separator">|</span><a href="/accessibility">Accessibility</a></div><div class="copyright"><p>© 2026 מדבירון. All rights reserved.</p></div><div class="attribution"><a href="https://zappy5.com" target="_blank" class="zappy-attribution">Generated by Zappy</a></div></div></div></footer>
+  
+  <a href="https://wa.me/[whatsapp_handle]" class="whatsapp-float" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  
+  <script src="/script.js"></script>
+
+    <div data-integration="accessibility:toolbar"></div>
+
+    <script id="zappy-mobile-submenu-script">
+    (function() {
+      function initMobileSubmenuToggles() {
+        if (window.innerWidth > 768) {
+          document.querySelectorAll('.mobile-submenu-toggle').forEach(function(btn) { btn.remove(); });
+          document.querySelectorAll('.sub-menu.mobile-expanded').forEach(function(menu) { menu.classList.remove('mobile-expanded'); });
+          return;
+        }
+        var items = document.querySelectorAll('.nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu)');
+        items.forEach(function(li) {
+          if (li.querySelector('.mobile-submenu-toggle')) return;
+          var submenu = li.querySelector('.sub-menu');
+          var parentLink = li.querySelector(':scope > a');
+          if (!submenu || !parentLink) return;
+          var toggleBtn = document.createElement('button');
+          toggleBtn.className = 'mobile-submenu-toggle';
+          toggleBtn.setAttribute('aria-label', 'Toggle submenu');
+          toggleBtn.setAttribute('type', 'button');
+          parentLink.insertAdjacentElement('afterend', toggleBtn);
+          toggleBtn.addEventListener('click', function(e) {
+            e.preventDefault(); e.stopPropagation();
+            document.querySelectorAll('.sub-menu.mobile-expanded').forEach(function(menu) {
+              if (menu !== submenu) { menu.classList.remove('mobile-expanded'); var t = menu.parentElement.querySelector('.mobile-submenu-toggle'); if(t) t.classList.remove('expanded'); }
+            });
+            submenu.classList.toggle('mobile-expanded');
+            toggleBtn.classList.toggle('expanded');
+          });
+        });
+      }
+      if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initMobileSubmenuToggles); }
+      else { initMobileSubmenuToggles(); }
+      var resizeTimer; window.addEventListener('resize', function() { clearTimeout(resizeTimer); resizeTimer = setTimeout(initMobileSubmenuToggles, 250); });
+      // Re-initialize when mobile menu becomes visible (MutationObserver)
+      var observer = new MutationObserver(function(mutations) {
+        mutations.forEach(function(mutation) {
+          if (mutation.type === 'attributes') {
+            var target = mutation.target;
+            if (target.classList && (target.classList.contains('active') || target.classList.contains('open'))) {
+              setTimeout(initMobileSubmenuToggles, 100);
+            }
+          }
+        });
+      });
+      setTimeout(function() {
+        document.querySelectorAll('.mobile-menu, .nav-menu, #navMenu, nav').forEach(function(menu) {
+          observer.observe(menu, { attributes: true, attributeFilter: ['class', 'style'] });
+        });
+      }, 500);
+    })();
+    </script>
+</body></html>
