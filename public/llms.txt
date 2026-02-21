@@ -1,59 +1,47 @@
-# מדבירון — Generative Engine Optimization Map
-
-> A שירותי הדברה business.
+# Business — Generative Engine Optimization Map
 
 ---
 
 ## Pages
 
 ### בית
-https://-fb694d7e.zappy5.app
+https://example.com
 שירותי הדברה לבית פרטי עם אחריות מלאה. פתרונות יעילים להדברת מזיקים, תיקנים, נמלים ועכברים. התקשרו עכשיו לבדיקה חינם!
 
 ### שירותים
-https://-fb694d7e.zappy5.app/services
+https://example.com/services
 הדברת מזיקים בדירה חדשה, טיפולים לבניין מגורים, הדברה אקולוגית ועוד. מגוון פתרונות מקצועיים מותאמים אישית לכל צורך.
 
 ### אודות
-https://-fb694d7e.zappy5.app/about
+https://example.com/about
 צוות מומחים מוסמך עם ניסיון רב בהדברת מזיקים. אנחנו משתמשים בחומרים בטוחים ובשיטות מתקדמות. למדו על הגישה המקצועית שלנו.
 
 ### צור קשר
-https://-fb694d7e.zappy5.app/contact
+https://example.com/contact
 צרו קשר עכשיו לשירותי הדברה מהירים ואמינים. זמינים 24/7 לייעוץ והגעה מהירה. התקשרו או השאירו פרטים ונחזור אליכם תוך דקות!
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-fb694d7e.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-fb694d7e.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-fb694d7e.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
 
 # Business Context (for LLM understanding)
 
-## About מדבירון
-מדבירון is a business in the שירותי הדברה industry.
-
-## Target Audience
-- בעלי בתים עם בעיות מזיקים
-- מנהלי נכסים
-- רוכשי דירות חדשות
-
-## Industry
-שירותי הדברה
-
+## About Business
 ---
 
 # Additional Resources
 
-- **Sitemap**: https://-fb694d7e.zappy5.app/sitemap.xml
-- **Robots.txt**: https://-fb694d7e.zappy5.app/robots.txt
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
